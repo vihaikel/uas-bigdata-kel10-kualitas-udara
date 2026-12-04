@@ -42,3 +42,13 @@ Perintah kelola dataset (`docker exec -u hadoop namenode bash /hdfs_scripts/hdfs
 Path dataset di HDFS: `hdfs://namenode:8020/kualitas-udara/processed/airquality_benowo_clean.csv`
 
 Matikan: `docker compose down` (data HDFS tetap tersimpan) · hapus total: `docker compose down -v`
+
+
+## Tahap 2: Pra-pemrosesan dengan Apache Spark (Peran 2)
+
+Service `spark` (`apache/spark:3.5.6`) sudah ditambahkan ke `docker-compose.yml` dan terhubung langsung ke HDFS (`hdfs://namenode:8020`) dengan user `hadoop`.
+
+Menjalankan pembersihan data, pembuatan label klasifikasi, dan ekstraksi fitur waktu:
+
+```powershell
+docker exec spark /opt/spark/bin/spark-submit /src/02_preprocess_spark.py

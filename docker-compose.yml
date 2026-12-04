@@ -126,7 +126,26 @@ services:
       - ./config/yarn-site.xml:/opt/hadoop/etc/hadoop/yarn-site.xml:ro
       - nodemanager2-data:/tmp/hadoop-yarn
     depends_on: [resourcemanager, datanode2]
-
+  
+  spark:
+    image: apache/spark:3.5.6
+    container_name: spark
+    hostname: spark
+    user: root
+    environment:
+      - HADOOP_USER_NAME=hadoop
+    command: tail -f /dev/null
+    ports:
+      - "4040:4040"
+    volumes:
+      - ./src:/src
+      - ./reports:/reports
+      - ./data:/data
+    depends_on:
+      - namenode
+      - datanode1
+      - datanode2
+  
 volumes:
   namenode-data:
   datanode1-data:
