@@ -1,0 +1,21 @@
+model,fraksi,params,macro_f1_validasi,akurasi_validasi,waktu_fit_detik
+logreg,1.0,{'regParam': 0.0},0.3154,0.5768,7.05
+logreg,1.0,{'regParam': 0.01},0.3119,0.5741,1.6
+logreg,1.0,{'regParam': 0.1},0.2958,0.5634,0.88
+logreg_bobot,1.0,{'regParam': 0.0},0.3545,0.4032,1.46
+logreg_bobot,1.0,{'regParam': 0.01},0.3478,0.3928,1.09
+logreg_bobot,1.0,{'regParam': 0.1},0.3321,0.3712,0.67
+decision_tree,1.0,{'maxDepth': 5},0.3392,0.6089,1.14
+decision_tree,1.0,{'maxDepth': 8},0.4146,0.6121,0.81
+decision_tree,1.0,{'maxDepth': 12},0.4111,0.5752,1.42
+decision_tree_bobot,1.0,{'maxDepth': 5},0.3887,0.4507,0.6
+decision_tree_bobot,1.0,{'maxDepth': 8},0.4194,0.4702,0.71
+decision_tree_bobot,1.0,{'maxDepth': 12},0.3968,0.466,1.15
+random_forest,1.0,"{'maxDepth': 8, 'numTrees': 50}",0.3827,0.6323,5.03
+random_forest,1.0,"{'maxDepth': 8, 'numTrees': 100}",0.3805,0.6324,9.92
+random_forest,1.0,"{'maxDepth': 12, 'numTrees': 50}",0.4094,0.6244,17.8
+random_forest,1.0,"{'maxDepth': 12, 'numTrees': 100}",0.4085,0.6244,45.76
+random_forest_bobot,1.0,"{'maxDepth': 8, 'numTrees': 50}",0.4225,0.485,5.13
+random_forest_bobot,1.0,"{'maxDepth': 8, 'numTrees': 100}",0.4199,0.4832,10.67
+random_forest_bobot,1.0,"{'maxDepth': 12, 'numTrees': 50}",0.4449,0.5524,16.85
+random_forest_bobot,1.0,"{'maxDepth': 12, 'numTrees': 100}",0.4446,0.5509,39.78
