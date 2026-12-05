@@ -1,10 +1,9 @@
-
 import os
 import pandas as pd
 import matplotlib.pyplot as plt
 
 # Folder input dan output
-report_dir = "reports"
+report_dir = "/reports"
 os.makedirs(report_dir, exist_ok=True)
 
 # Membaca hasil analisis Spark

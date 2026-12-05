@@ -1,0 +1,7 @@
+model,fraksi,n_latih,parameter,waktu_latih_detik,waktu_prediksi_detik
+logreg,1.0,84055,{'regParam': 0.0},2.22,0.2
+logreg_bobot,1.0,84055,{'regParam': 0.0},1.4,0.12
+decision_tree,1.0,84055,{'maxDepth': 8},0.75,0.2
+decision_tree_bobot,1.0,84055,{'maxDepth': 8},0.71,0.14
+random_forest,1.0,84055,"{'maxDepth': 12, 'numTrees': 50}",25.96,1.67
+random_forest_bobot,1.0,84055,"{'maxDepth': 12, 'numTrees': 50}",24.07,1.45
