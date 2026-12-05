@@ -1,0 +1,5 @@
+Kelas mayoritas train: 1
+Jumlah data train: 84055
+Jumlah data test: 21631
+Prediksi benar: 10271
+Baseline accuracy: 47.48%

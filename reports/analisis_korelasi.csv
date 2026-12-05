@@ -1,0 +1,7 @@
+sensor_1,sensor_2,korelasi_pearson
+pm25,co2,0.4807
+pm25,temp_c,-0.2652
+pm25,humidity,0.2404
+co2,temp_c,-0.424
+co2,humidity,0.4619
+temp_c,humidity,-0.8731
