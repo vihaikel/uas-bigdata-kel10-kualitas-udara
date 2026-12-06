@@ -52,3 +52,42 @@ Menjalankan pembersihan data, pembuatan label klasifikasi, dan ekstraksi fitur w
 
 ```powershell
 docker exec spark /opt/spark/bin/spark-submit /src/02_preprocess_spark.py
+```
+
+## Tahap 4: Model SVM dengan Spark MLlib (Peran 4)
+
+Script: `src/06_svm_ovr.py`. Membaca `/kualitas-udara/features/benowo_fitur` (keluaran `05_feature_engineering.py`), jadi jalankan tahap 2 dan 3 lebih dulu.
+
+Prasyarat: container `spark` butuh `numpy` (hilang jika container dibuat ulang dengan `docker compose down` lalu `up`):
+
+```powershell
+docker exec spark bash -c "apt-get update && apt-get install -y python3-numpy"
+```
+
+Menjalankan (tidak perlu virtual environment; semua berjalan di dalam container):
+
+```powershell
+docker exec spark /opt/spark/bin/spark-submit /src/06_svm_ovr.py                  # penuh: tuning, bobot kelas, SVM biner
+docker exec spark /opt/spark/bin/spark-submit /src/06_svm_ovr.py --fraksi 0.25    # eksperimen skala data
+docker exec spark /opt/spark/bin/spark-submit /src/06_svm_ovr.py --fraksi 0.5
+```
+
+Opsi: `--bobot tidak|ya|keduanya`, `--tanpa-biner`, `--tanpa-simpan-model`. Jalankan tanpa `--fraksi` hanya sekali karena laporan CSV bersifat menambah baris.
+
+Rancangan eksperimen:
+
+- Tuning manual (bukan `CrossValidator` acak, karena data deret waktu): latih 2022-2023, validasi 2024, `regParam` 0.001 / 0.01 / 0.1 / 1.0, `maxIter=100`, dipilih berdasarkan macro-F1.
+- Final: latih ulang pada 2022-2024 dengan `regParam` terbaik, prediksi data uji 2025.
+- Tiga model: `svm_ovr` (OneVsRest + LinearSVC, 4 kelas), `svm_ovr_bobot` (dengan bobot kelas), `svm_biner` (LinearSVC, `label_biner`).
+
+Output:
+
+| Lokasi | Isi |
+|---|---|
+| `/kualitas-udara/models/{svm_ovr,svm_ovr_bobot,svm_biner}` | model tersimpan (hanya pada run penuh) |
+| `/kualitas-udara/predictions/{svm_ovr,svm_ovr_bobot,svm_biner}` | Parquet: `timestamp`, label, `prediction` (data uji 2025) |
+| `reports/hasil_tuning_svm.csv` | macro-F1 dan akurasi validasi tiap `regParam` |
+| `reports/recall_per_kelas_svm.csv` | recall, precision, F1 per kelas (tanpa vs dengan bobot) |
+| `reports/waktu_latih_svm.csv` | waktu latih dan prediksi per fraksi data |
+
+Catatan untuk evaluasi (Peran 5): kolom label prediksi `svm_ovr` dan `svm_ovr_bobot` bernama `label_4kelas`, sedangkan `svm_biner` bernama `label_biner` (`label_biner = 1` jika `label_4kelas >= 2`, yaitu AQI di atas 100). Run dengan `--fraksi` menulis prediksi ke folder berakhiran `_f25`, `_f50`, dan tidak menyimpan model.
