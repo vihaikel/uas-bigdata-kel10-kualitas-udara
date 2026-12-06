@@ -243,11 +243,11 @@ Hasil lengkap dihasilkan otomatis dan tidak ditulis ulang di sini agar selalu se
 
 | Nama | NIM | Kontribusi |
 |---|---|---|
-| **TODO** | **TODO** | **TODO** |
-| **TODO** | **TODO** | **TODO** |
-| **TODO** | **TODO** | **TODO** |
-| **TODO** | **TODO** | **TODO** |
-| **TODO** | **TODO** | **TODO** |
+| **Mohamad Hafiz Sabar** | **24051204071** | **TODO** |
+| **Yoan Fandi Effendi** | **24051204072** | **TODO** |
+| **Renjiro Albajili Mahdika** | **24051204077** | **TODO** |
+| **Fawwaz Baghiz** | **24051204094** | **TODO** |
+| **Muhammad Fahreza Yudistra** | **240512040103** | **TODO** |
 
 ## 11. Referensi
 
