@@ -1,9 +1,13 @@
 import os
+import argparse
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# Folder input dan output
-report_dir = "/reports"
+ap = argparse.ArgumentParser()
+ap.add_argument("--report-dir", default="reports")   # default: folder reports di root proyek
+args = ap.parse_args()
+
+report_dir = args.report_dir
 os.makedirs(report_dir, exist_ok=True)
 
 # Membaca hasil analisis Spark
