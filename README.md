@@ -69,7 +69,7 @@ docker-compose.yml         cluster Hadoop + Spark + MongoDB
 |---|---|---|---|
 | `prepare_data.py` | host | menggabungkan sheet xlsx menjadi satu CSV (Spark tidak membaca xlsx secara bawaan) | `data/processed/*.csv` |
 | `02_preprocess_spark.py` | Spark | membaca dari HDFS, memeriksa skema/jumlah baris, menangani duplikat dan data tidak valid, membuat label dan fitur waktu | `/kualitas-udara/clean/benowo_clean`, `reports/laporan_pembersihan.md` |
-| `03_analisis.py` | Spark | 5 analisis: pola jam, pola bulan, korelasi fitur terhadap target (DataFrame API); distribusi kelas dan ringkasan per tahun (Spark SQL) | `reports/analisis_*.csv` |
+| `03_analisis.py` | Spark | 3 analisis: pola jam, pola bulan, korelasi fitur terhadap target (DataFrame API)) | `reports/analisis_*.csv` |
 | `04_visualisasi.py` | host | grafik dari hasil analisis | `reports/grafik_pola_*.png`, `grafik_korelasi_sensor.png`, `grafik_kelas_per_tahun.png`, `grafik_ringkasan_tahun.png` |
 | `05_feature_engineering.py` | Spark | VectorAssembler + StandardScaler, pembagian data latih/uji | `/kualitas-udara/features/benowo_fitur`, `reports/distribusi_kelas_train_test.csv` |
 | `06_svm_ovr.py` | Spark | OneVsRest(LinearSVC) 4 kelas (dengan/tanpa bobot kelas) dan SVM biner, tuning, prediksi | `/kualitas-udara/predictions/`, `/kualitas-udara/models/`, `reports/*_svm.csv` |
