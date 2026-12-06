@@ -120,8 +120,10 @@ docker exec spark /opt/spark/bin/spark-submit /src/07_model_pembanding.py
 # Eksperimen skala data (data latih diperkecil)
 docker exec spark /opt/spark/bin/spark-submit /src/06_svm_ovr.py --fraksi 0.25
 docker exec spark /opt/spark/bin/spark-submit /src/06_svm_ovr.py --fraksi 0.5
+docker exec spark /opt/spark/bin/spark-submit /src/06_svm_ovr.py #fraksi 1.0 (default)
 docker exec spark /opt/spark/bin/spark-submit /src/07_model_pembanding.py --fraksi 0.25
 docker exec spark /opt/spark/bin/spark-submit /src/07_model_pembanding.py --fraksi 0.5
+docker exec spark /opt/spark/bin/spark-submit /src/07_model_pembanding.py #fraksi 1.0 (default)
 
 # Evaluasi dan grafik
 docker exec spark /opt/spark/bin/spark-submit /src/08_evaluasi.py
