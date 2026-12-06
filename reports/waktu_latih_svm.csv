@@ -1,0 +1,10 @@
+model,fraksi,n_latih,regParam,maxIter,waktu_latih_detik,waktu_prediksi_detik
+svm_ovr,1.0,84055,0.001,100,10.56,1.0
+svm_ovr_bobot,1.0,84055,0.1,100,10.62,0.73
+svm_biner,1.0,84055,0.001,100,1.75,0.13
+svm_ovr,0.25,21090,0.001,100,9.35,0.87
+svm_ovr_bobot,0.25,21090,0.1,100,7.63,0.72
+svm_biner,0.25,21090,0.001,100,1.27,0.14
+svm_ovr,0.5,42138,0.001,100,9.15,0.86
+svm_ovr_bobot,0.5,42138,0.001,100,10.55,0.83
+svm_biner,0.5,42138,0.001,100,1.22,0.13
