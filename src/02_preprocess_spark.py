@@ -16,7 +16,7 @@ import argparse
 from pyspark.sql import SparkSession, functions as F, types as T
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--input",  default="hdfs://namenode:8020/kualitas-udara/processed/airquality_benowo_clean.csv")
+ap.add_argument("--input",  default="hdfs://namenode:8020/kualitas-udara/processed/airquality_benowo_merged.csv")
 ap.add_argument("--output", default="hdfs://namenode:8020/kualitas-udara/clean/benowo_clean")
 ap.add_argument("--report", default="/reports/laporan_pembersihan.md")
 args = ap.parse_args()
@@ -54,10 +54,13 @@ kosong = df.select([F.sum(F.col(c).isNull().cast("int")).alias(c) for c in df.co
 print("Nilai kosong per kolom:", kosong)
 
 # ---------------------------------------------------------- 3. DUPLIKAT
-df = df.drop("temp_f").dropDuplicates()          # temp_f = duplikat temp_c dalam Fahrenheit
+df = df.drop("temp_f")                      # temp_f = temp_c dalam Fahrenheit
+df = df.dropDuplicates(["timestamp"])
 n_dedup = df.count()
 
 # ------------------------------------- 4. DATA TIDAK VALID (kolom wajib)
+n_null_wajib = df.filter(F.col("timestamp").isNull() | F.col("aqi_us").isNull()
+                         | F.col("pm25").isNull() | F.col("pm10").isNull()).count()
 df = df.filter(F.col("timestamp").isNotNull()
                & F.col("aqi_us").between(*LIMITS["aqi_us"])
                & F.col("pm25").between(*LIMITS["pm25"])
@@ -131,6 +134,7 @@ Keluaran: `{args.output}`
 | **Data bersih akhir** | **{n_akhir:,}** | |
 
 Rentang waktu: {rentang['a']} sampai {rentang['b']}
+Dari baris yang dibuang pada tahap data tidak valid, {n_null_wajib:,} baris memiliki nilai kosong (null) pada kolom wajib; sisanya di luar batas kewajaran.
 
 ## Nilai kosong pada data masukan
 {kosong}

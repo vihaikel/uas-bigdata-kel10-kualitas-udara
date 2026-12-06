@@ -1,81 +1,61 @@
 model,fraksi,params,macro_f1_validasi,akurasi_validasi,waktu_fit_detik
-logreg,1.0,{'regParam': 0.0},0.3154,0.5768,7.05
-logreg,1.0,{'regParam': 0.01},0.3119,0.5741,1.6
-logreg,1.0,{'regParam': 0.1},0.2958,0.5634,0.88
-logreg_bobot,1.0,{'regParam': 0.0},0.3545,0.4032,1.46
-logreg_bobot,1.0,{'regParam': 0.01},0.3478,0.3928,1.09
-logreg_bobot,1.0,{'regParam': 0.1},0.3321,0.3712,0.67
-decision_tree,1.0,{'maxDepth': 5},0.3392,0.6089,1.14
-decision_tree,1.0,{'maxDepth': 8},0.4146,0.6121,0.81
-decision_tree,1.0,{'maxDepth': 12},0.4111,0.5752,1.42
-decision_tree_bobot,1.0,{'maxDepth': 5},0.3887,0.4507,0.6
-decision_tree_bobot,1.0,{'maxDepth': 8},0.4194,0.4702,0.71
-decision_tree_bobot,1.0,{'maxDepth': 12},0.3968,0.466,1.15
-random_forest,1.0,"{'maxDepth': 8, 'numTrees': 50}",0.3827,0.6323,5.03
-random_forest,1.0,"{'maxDepth': 8, 'numTrees': 100}",0.3805,0.6324,9.92
-random_forest,1.0,"{'maxDepth': 12, 'numTrees': 50}",0.4094,0.6244,17.8
-random_forest,1.0,"{'maxDepth': 12, 'numTrees': 100}",0.4085,0.6244,45.76
-random_forest_bobot,1.0,"{'maxDepth': 8, 'numTrees': 50}",0.4225,0.485,5.13
-random_forest_bobot,1.0,"{'maxDepth': 8, 'numTrees': 100}",0.4199,0.4832,10.67
-random_forest_bobot,1.0,"{'maxDepth': 12, 'numTrees': 50}",0.4449,0.5524,16.85
-random_forest_bobot,1.0,"{'maxDepth': 12, 'numTrees': 100}",0.4446,0.5509,39.78
-logreg,1.0,{'regParam': 0.0},0.3154,0.5768,7.42
-logreg,1.0,{'regParam': 0.01},0.3119,0.5741,1.44
-logreg,1.0,{'regParam': 0.1},0.2958,0.5634,0.83
-logreg_bobot,1.0,{'regParam': 0.0},0.3545,0.4032,1.46
-logreg_bobot,1.0,{'regParam': 0.01},0.3478,0.3928,1.01
-logreg_bobot,1.0,{'regParam': 0.1},0.3321,0.3712,0.69
-decision_tree,1.0,{'maxDepth': 5},0.3392,0.6089,1.07
-decision_tree,1.0,{'maxDepth': 8},0.4146,0.6121,0.76
-decision_tree,1.0,{'maxDepth': 12},0.4111,0.5752,1.1
-decision_tree_bobot,1.0,{'maxDepth': 5},0.3887,0.4507,0.59
-decision_tree_bobot,1.0,{'maxDepth': 8},0.4194,0.4702,0.66
-decision_tree_bobot,1.0,{'maxDepth': 12},0.3968,0.466,1.05
-random_forest,1.0,"{'maxDepth': 8, 'numTrees': 50}",0.3827,0.6323,5.45
-random_forest,1.0,"{'maxDepth': 8, 'numTrees': 100}",0.3805,0.6324,11.6
-random_forest,1.0,"{'maxDepth': 12, 'numTrees': 50}",0.4094,0.6244,17.72
-random_forest,1.0,"{'maxDepth': 12, 'numTrees': 100}",0.4085,0.6244,42.67
-random_forest_bobot,1.0,"{'maxDepth': 8, 'numTrees': 50}",0.4225,0.485,5.12
-random_forest_bobot,1.0,"{'maxDepth': 8, 'numTrees': 100}",0.4199,0.4832,10.26
-random_forest_bobot,1.0,"{'maxDepth': 12, 'numTrees': 50}",0.4449,0.5524,17.16
-random_forest_bobot,1.0,"{'maxDepth': 12, 'numTrees': 100}",0.4446,0.5509,47.43
-logreg,0.25,{'regParam': 0.0},0.3204,0.5757,5.65
-logreg,0.25,{'regParam': 0.01},0.3173,0.5739,1.22
-logreg,0.25,{'regParam': 0.1},0.2987,0.5637,0.85
-logreg_bobot,0.25,{'regParam': 0.0},0.3445,0.3883,1.29
-logreg_bobot,0.25,{'regParam': 0.01},0.3407,0.382,0.91
-logreg_bobot,0.25,{'regParam': 0.1},0.3234,0.3576,0.52
-decision_tree,0.25,{'maxDepth': 5},0.359,0.6064,0.95
-decision_tree,0.25,{'maxDepth': 8},0.4086,0.6097,0.64
-decision_tree,0.25,{'maxDepth': 12},0.3966,0.5582,0.97
-decision_tree_bobot,0.25,{'maxDepth': 5},0.3749,0.4575,0.46
-decision_tree_bobot,0.25,{'maxDepth': 8},0.3758,0.4356,0.61
-decision_tree_bobot,0.25,{'maxDepth': 12},0.3916,0.4782,0.93
-random_forest,0.25,"{'maxDepth': 8, 'numTrees': 50}",0.3927,0.6362,2.37
-random_forest,0.25,"{'maxDepth': 8, 'numTrees': 100}",0.3871,0.6327,4.53
-random_forest,0.25,"{'maxDepth': 12, 'numTrees': 50}",0.414,0.6247,8.12
-random_forest,0.25,"{'maxDepth': 12, 'numTrees': 100}",0.4127,0.622,17.47
-random_forest_bobot,0.25,"{'maxDepth': 8, 'numTrees': 50}",0.4314,0.5163,2.44
-random_forest_bobot,0.25,"{'maxDepth': 8, 'numTrees': 100}",0.4297,0.5163,4.69
-random_forest_bobot,0.25,"{'maxDepth': 12, 'numTrees': 50}",0.4421,0.5768,7.79
-random_forest_bobot,0.25,"{'maxDepth': 12, 'numTrees': 100}",0.441,0.5802,18.23
-logreg,0.5,{'regParam': 0.0},0.3172,0.5777,6.07
-logreg,0.5,{'regParam': 0.01},0.3136,0.5755,1.27
-logreg,0.5,{'regParam': 0.1},0.2966,0.5641,0.77
-logreg_bobot,0.5,{'regParam': 0.0},0.35,0.3981,1.27
-logreg_bobot,0.5,{'regParam': 0.01},0.3429,0.3872,1.01
-logreg_bobot,0.5,{'regParam': 0.1},0.3256,0.3634,0.65
-decision_tree,0.5,{'maxDepth': 5},0.3503,0.6162,1.04
-decision_tree,0.5,{'maxDepth': 8},0.405,0.6079,0.68
-decision_tree,0.5,{'maxDepth': 12},0.4116,0.577,0.91
-decision_tree_bobot,0.5,{'maxDepth': 5},0.3677,0.4098,0.48
-decision_tree_bobot,0.5,{'maxDepth': 8},0.4137,0.4874,0.6
-decision_tree_bobot,0.5,{'maxDepth': 12},0.3976,0.4819,0.98
-random_forest,0.5,"{'maxDepth': 8, 'numTrees': 50}",0.3848,0.6321,3.33
-random_forest,0.5,"{'maxDepth': 8, 'numTrees': 100}",0.3835,0.6333,6.63
-random_forest,0.5,"{'maxDepth': 12, 'numTrees': 50}",0.4141,0.6222,11.9
-random_forest,0.5,"{'maxDepth': 12, 'numTrees': 100}",0.4119,0.6241,28.42
-random_forest_bobot,0.5,"{'maxDepth': 8, 'numTrees': 50}",0.4324,0.5028,3.16
-random_forest_bobot,0.5,"{'maxDepth': 8, 'numTrees': 100}",0.4266,0.4999,6.57
-random_forest_bobot,0.5,"{'maxDepth': 12, 'numTrees': 50}",0.4445,0.5696,10.23
-random_forest_bobot,0.5,"{'maxDepth': 12, 'numTrees': 100}",0.4456,0.5683,26.03
+logreg,1.0,{'regParam': 0.0},0.3155,0.5769,6.08
+logreg,1.0,{'regParam': 0.01},0.3118,0.5741,1.52
+logreg,1.0,{'regParam': 0.1},0.2958,0.5634,0.89
+logreg_bobot,1.0,{'regParam': 0.0},0.3544,0.4031,1.83
+logreg_bobot,1.0,{'regParam': 0.01},0.3478,0.3929,1.15
+logreg_bobot,1.0,{'regParam': 0.1},0.3322,0.3712,0.85
+decision_tree,1.0,{'maxDepth': 5},0.3392,0.6089,1.44
+decision_tree,1.0,{'maxDepth': 8},0.4146,0.6121,0.97
+decision_tree,1.0,{'maxDepth': 12},0.4106,0.574,1.31
+decision_tree_bobot,1.0,{'maxDepth': 5},0.3886,0.4389,0.56
+decision_tree_bobot,1.0,{'maxDepth': 8},0.4088,0.4638,0.84
+decision_tree_bobot,1.0,{'maxDepth': 12},0.399,0.4653,1.33
+random_forest,1.0,"{'maxDepth': 8, 'numTrees': 50}",0.3826,0.6313,5.93
+random_forest,1.0,"{'maxDepth': 8, 'numTrees': 100}",0.3858,0.6346,11.95
+random_forest,1.0,"{'maxDepth': 12, 'numTrees': 50}",0.4111,0.6232,17.87
+random_forest,1.0,"{'maxDepth': 12, 'numTrees': 100}",0.4073,0.6229,43.53
+random_forest_bobot,1.0,"{'maxDepth': 8, 'numTrees': 50}",0.4246,0.487,5.01
+random_forest_bobot,1.0,"{'maxDepth': 8, 'numTrees': 100}",0.4244,0.4895,10.58
+random_forest_bobot,1.0,"{'maxDepth': 12, 'numTrees': 50}",0.4458,0.5524,16.49
+random_forest_bobot,1.0,"{'maxDepth': 12, 'numTrees': 100}",0.4476,0.5539,40.14
+logreg,0.25,{'regParam': 0.0},0.3183,0.5766,5.43
+logreg,0.25,{'regParam': 0.01},0.3145,0.5738,1.29
+logreg,0.25,{'regParam': 0.1},0.2974,0.5639,0.66
+logreg_bobot,0.25,{'regParam': 0.0},0.3483,0.3965,1.41
+logreg_bobot,0.25,{'regParam': 0.01},0.3428,0.3879,0.9
+logreg_bobot,0.25,{'regParam': 0.1},0.3265,0.3648,0.66
+decision_tree,0.25,{'maxDepth': 5},0.3398,0.6048,1.06
+decision_tree,0.25,{'maxDepth': 8},0.4026,0.595,0.71
+decision_tree,0.25,{'maxDepth': 12},0.395,0.5538,0.93
+decision_tree_bobot,0.25,{'maxDepth': 5},0.3749,0.4657,0.52
+decision_tree_bobot,0.25,{'maxDepth': 8},0.3893,0.448,0.7
+decision_tree_bobot,0.25,{'maxDepth': 12},0.3904,0.4765,1.04
+random_forest,0.25,"{'maxDepth': 8, 'numTrees': 50}",0.3902,0.635,2.42
+random_forest,0.25,"{'maxDepth': 8, 'numTrees': 100}",0.39,0.6334,4.91
+random_forest,0.25,"{'maxDepth': 12, 'numTrees': 50}",0.418,0.621,8.71
+random_forest,0.25,"{'maxDepth': 12, 'numTrees': 100}",0.4203,0.6247,18.71
+random_forest_bobot,0.25,"{'maxDepth': 8, 'numTrees': 50}",0.4286,0.5131,2.37
+random_forest_bobot,0.25,"{'maxDepth': 8, 'numTrees': 100}",0.4344,0.5182,4.4
+random_forest_bobot,0.25,"{'maxDepth': 12, 'numTrees': 50}",0.4499,0.5795,7.96
+random_forest_bobot,0.25,"{'maxDepth': 12, 'numTrees': 100}",0.4493,0.5844,18.9
+logreg,0.5,{'regParam': 0.0},0.315,0.5773,5.8
+logreg,0.5,{'regParam': 0.01},0.3112,0.5745,1.39
+logreg,0.5,{'regParam': 0.1},0.2952,0.5632,0.8
+logreg_bobot,0.5,{'regParam': 0.0},0.351,0.4028,1.41
+logreg_bobot,0.5,{'regParam': 0.01},0.3444,0.3915,0.96
+logreg_bobot,0.5,{'regParam': 0.1},0.3271,0.3673,0.68
+decision_tree,0.5,{'maxDepth': 5},0.356,0.6072,1.03
+decision_tree,0.5,{'maxDepth': 8},0.4094,0.6061,0.7
+decision_tree,0.5,{'maxDepth': 12},0.4034,0.5648,1.06
+decision_tree_bobot,0.5,{'maxDepth': 5},0.3779,0.4252,0.52
+decision_tree_bobot,0.5,{'maxDepth': 8},0.3727,0.4279,0.67
+decision_tree_bobot,0.5,{'maxDepth': 12},0.4034,0.488,1.13
+random_forest,0.5,"{'maxDepth': 8, 'numTrees': 50}",0.379,0.633,3.52
+random_forest,0.5,"{'maxDepth': 8, 'numTrees': 100}",0.3836,0.6351,8.45
+random_forest,0.5,"{'maxDepth': 12, 'numTrees': 50}",0.4146,0.626,11.93
+random_forest,0.5,"{'maxDepth': 12, 'numTrees': 100}",0.4154,0.628,28.78
+random_forest_bobot,0.5,"{'maxDepth': 8, 'numTrees': 50}",0.4306,0.5012,3.43
+random_forest_bobot,0.5,"{'maxDepth': 8, 'numTrees': 100}",0.4262,0.4967,7.91
+random_forest_bobot,0.5,"{'maxDepth': 12, 'numTrees': 50}",0.4438,0.5691,11.87
+random_forest_bobot,0.5,"{'maxDepth': 12, 'numTrees': 100}",0.4472,0.5722,29.34
