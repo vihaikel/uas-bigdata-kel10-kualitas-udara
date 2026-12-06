@@ -1,0 +1,137 @@
+model,fraksi,tipe_tugas,kelas,nama_kelas,support,diprediksi,precision,recall,f1
+decision_tree,1.0,4kelas,0,Good,652,12,0.1667,0.0031,0.006
+decision_tree,1.0,4kelas,1,Moderate,10271,12883,0.6436,0.8073,0.7162
+decision_tree,1.0,4kelas,2,Unhealthy_Sensitive,5226,993,0.29,0.0551,0.0926
+decision_tree,1.0,4kelas,3,Unhealthy+,5482,7743,0.5147,0.7269,0.6026
+decision_tree,1.0,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,12895,0.6921,0.817,0.7493
+decision_tree,1.0,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,8736,0.7712,0.6292,0.693
+decision_tree_bobot,1.0,4kelas,0,Good,652,3864,0.0722,0.4279,0.1236
+decision_tree_bobot,1.0,4kelas,1,Moderate,10271,4184,0.7122,0.2901,0.4123
+decision_tree_bobot,1.0,4kelas,2,Unhealthy_Sensitive,5226,5542,0.2947,0.3125,0.3033
+decision_tree_bobot,1.0,4kelas,3,Unhealthy+,5482,8041,0.4975,0.7297,0.5916
+decision_tree_bobot,1.0,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,8048,0.7536,0.5553,0.6394
+decision_tree_bobot,1.0,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,13583,0.6423,0.8148,0.7184
+decision_tree_bobot,0.25,4kelas,0,Good,652,2246,0.069,0.2377,0.107
+decision_tree_bobot,0.25,4kelas,1,Moderate,10271,5564,0.6731,0.3646,0.473
+decision_tree_bobot,0.25,4kelas,2,Unhealthy_Sensitive,5226,5744,0.2782,0.3058,0.2913
+decision_tree_bobot,0.25,4kelas,3,Unhealthy+,5482,8077,0.4784,0.7049,0.57
+decision_tree_bobot,0.25,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,7810,0.7343,0.525,0.6123
+decision_tree_bobot,0.25,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,13821,0.6246,0.8062,0.7039
+decision_tree_bobot,0.5,4kelas,0,Good,652,3730,0.0718,0.411,0.1223
+decision_tree_bobot,0.5,4kelas,1,Moderate,10271,4641,0.7001,0.3163,0.4358
+decision_tree_bobot,0.5,4kelas,2,Unhealthy_Sensitive,5226,6740,0.308,0.3972,0.347
+decision_tree_bobot,0.5,4kelas,3,Unhealthy+,5482,6520,0.5486,0.6525,0.5961
+decision_tree_bobot,0.5,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,8371,0.7507,0.5753,0.6514
+decision_tree_bobot,0.5,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,13260,0.6502,0.8051,0.7194
+decision_tree,0.25,4kelas,0,Good,652,18,0.5556,0.0153,0.0299
+decision_tree,0.25,4kelas,1,Moderate,10271,12719,0.6382,0.7903,0.7061
+decision_tree,0.25,4kelas,2,Unhealthy_Sensitive,5226,1225,0.3176,0.0744,0.1206
+decision_tree,0.25,4kelas,3,Unhealthy+,5482,7669,0.5141,0.7193,0.5997
+decision_tree,0.25,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,12737,0.6864,0.8004,0.7391
+decision_tree,0.25,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,8894,0.7549,0.627,0.685
+decision_tree,0.5,4kelas,0,Good,652,162,0.2407,0.0598,0.0958
+decision_tree,0.5,4kelas,1,Moderate,10271,11260,0.6544,0.7175,0.6845
+decision_tree,0.5,4kelas,2,Unhealthy_Sensitive,5226,3194,0.2965,0.1812,0.2249
+decision_tree,0.5,4kelas,3,Unhealthy+,5482,7015,0.5103,0.653,0.5729
+decision_tree,0.5,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,11422,0.7022,0.7343,0.7179
+decision_tree,0.5,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,10209,0.7157,0.6824,0.6987
+logreg,1.0,4kelas,0,Good,652,11,0.0,0.0,0.0
+logreg,1.0,4kelas,1,Moderate,10271,15230,0.59,0.8749,0.7048
+logreg,1.0,4kelas,2,Unhealthy_Sensitive,5226,120,0.375,0.0086,0.0168
+logreg,1.0,4kelas,3,Unhealthy+,5482,6270,0.5147,0.5887,0.5492
+logreg,1.0,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,15241,0.6311,0.8805,0.7352
+logreg,1.0,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,6390,0.7958,0.4749,0.5948
+logreg_bobot,1.0,4kelas,0,Good,652,6762,0.0609,0.6319,0.1111
+logreg_bobot,1.0,4kelas,1,Moderate,10271,4687,0.6403,0.2922,0.4013
+logreg_bobot,1.0,4kelas,2,Unhealthy_Sensitive,5226,3530,0.3122,0.2109,0.2517
+logreg_bobot,1.0,4kelas,3,Unhealthy+,5482,6652,0.5006,0.6074,0.5489
+logreg_bobot,1.0,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,11449,0.6807,0.7134,0.6967
+logreg_bobot,1.0,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,10182,0.6926,0.6586,0.6752
+logreg_bobot,0.25,4kelas,0,Good,652,6895,0.0608,0.6426,0.111
+logreg_bobot,0.25,4kelas,1,Moderate,10271,4428,0.6382,0.2751,0.3845
+logreg_bobot,0.25,4kelas,2,Unhealthy_Sensitive,5226,3302,0.3065,0.1936,0.2373
+logreg_bobot,0.25,4kelas,3,Unhealthy+,5482,7006,0.4847,0.6195,0.5439
+logreg_bobot,0.25,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,11323,0.6826,0.7076,0.6949
+logreg_bobot,0.25,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,10308,0.6901,0.6644,0.677
+logreg_bobot,0.5,4kelas,0,Good,652,6902,0.061,0.6457,0.1115
+logreg_bobot,0.5,4kelas,1,Moderate,10271,4473,0.6414,0.2793,0.3892
+logreg_bobot,0.5,4kelas,2,Unhealthy_Sensitive,5226,3564,0.3072,0.2095,0.2491
+logreg_bobot,0.5,4kelas,3,Unhealthy+,5482,6692,0.4985,0.6085,0.5481
+logreg_bobot,0.5,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,11375,0.6806,0.7088,0.6944
+logreg_bobot,0.5,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,10256,0.6898,0.6607,0.675
+logreg,0.25,4kelas,0,Good,652,11,0.0,0.0,0.0
+logreg,0.25,4kelas,1,Moderate,10271,15119,0.5913,0.8704,0.7042
+logreg,0.25,4kelas,2,Unhealthy_Sensitive,5226,75,0.3333,0.0048,0.0094
+logreg,0.25,4kelas,3,Unhealthy+,5482,6426,0.5076,0.595,0.5479
+logreg,0.25,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,15130,0.6326,0.8762,0.7347
+logreg,0.25,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,6501,0.792,0.4809,0.5984
+logreg,0.5,4kelas,0,Good,652,11,0.0,0.0,0.0
+logreg,0.5,4kelas,1,Moderate,10271,15200,0.5905,0.8739,0.7048
+logreg,0.5,4kelas,2,Unhealthy_Sensitive,5226,139,0.3309,0.0088,0.0171
+logreg,0.5,4kelas,3,Unhealthy+,5482,6281,0.5138,0.5887,0.5487
+logreg,0.5,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,15211,0.6316,0.8796,0.7353
+logreg,0.5,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,6420,0.7952,0.4767,0.5961
+random_forest,1.0,4kelas,0,Good,652,13,0.5385,0.0107,0.0211
+random_forest,1.0,4kelas,1,Moderate,10271,12559,0.6594,0.8063,0.7255
+random_forest,1.0,4kelas,2,Unhealthy_Sensitive,5226,1757,0.3603,0.1211,0.1813
+random_forest,1.0,4kelas,3,Unhealthy+,5482,7302,0.5414,0.7211,0.6184
+random_forest,1.0,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,12572,0.7092,0.8163,0.759
+random_forest,1.0,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,9059,0.7785,0.6586,0.7135
+random_forest_bobot,1.0,4kelas,0,Good,652,2188,0.0804,0.2699,0.1239
+random_forest_bobot,1.0,4kelas,1,Moderate,10271,6952,0.6998,0.4737,0.5649
+random_forest_bobot,1.0,4kelas,2,Unhealthy_Sensitive,5226,5131,0.3165,0.3108,0.3136
+random_forest_bobot,1.0,4kelas,3,Unhealthy+,5482,7360,0.5349,0.7182,0.6131
+random_forest_bobot,1.0,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,9140,0.7511,0.6285,0.6843
+random_forest_bobot,1.0,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,12491,0.6751,0.7875,0.727
+random_forest_bobot,0.25,4kelas,0,Good,652,926,0.0734,0.1043,0.0862
+random_forest_bobot,0.25,4kelas,1,Moderate,10271,8190,0.684,0.5454,0.6069
+random_forest_bobot,0.25,4kelas,2,Unhealthy_Sensitive,5226,4734,0.3048,0.2761,0.2898
+random_forest_bobot,0.25,4kelas,3,Unhealthy+,5482,7781,0.51,0.7238,0.5984
+random_forest_bobot,0.25,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,9116,0.7489,0.625,0.6814
+random_forest_bobot,0.25,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,12515,0.6727,0.7862,0.7251
+random_forest_bobot,0.5,4kelas,0,Good,652,1611,0.0627,0.1549,0.0893
+random_forest_bobot,0.5,4kelas,1,Moderate,10271,7537,0.6962,0.5109,0.5893
+random_forest_bobot,0.5,4kelas,2,Unhealthy_Sensitive,5226,5128,0.3085,0.3027,0.3056
+random_forest_bobot,0.5,4kelas,3,Unhealthy+,5482,7355,0.5332,0.7154,0.611
+random_forest_bobot,0.5,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,9148,0.7516,0.6295,0.6852
+random_forest_bobot,0.5,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,12483,0.6758,0.7878,0.7275
+random_forest,0.25,4kelas,0,Good,652,13,0.6923,0.0138,0.0271
+random_forest,0.25,4kelas,1,Moderate,10271,12313,0.6586,0.7895,0.7181
+random_forest,0.25,4kelas,2,Unhealthy_Sensitive,5226,1797,0.335,0.1152,0.1714
+random_forest,0.25,4kelas,3,Unhealthy+,5482,7508,0.5241,0.7178,0.6059
+random_forest,0.25,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,12326,0.7087,0.7997,0.7514
+random_forest,0.25,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,9305,0.7649,0.6646,0.7112
+random_forest,0.5,4kelas,0,Good,652,20,0.6,0.0184,0.0357
+random_forest,0.5,4kelas,1,Moderate,10271,12349,0.66,0.7935,0.7206
+random_forest,0.5,4kelas,2,Unhealthy_Sensitive,5226,1988,0.3511,0.1336,0.1935
+random_forest,0.5,4kelas,3,Unhealthy+,5482,7274,0.5411,0.718,0.6171
+random_forest,0.5,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,12369,0.7098,0.8038,0.7539
+random_forest,0.5,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,9262,0.7686,0.6648,0.713
+svm_biner,1.0,biner,0,Good/Moderate (AQI<=100),10923,12181,0.673,0.7505,0.7097
+svm_biner,1.0,biner,1,Tidak sehat (AQI>100),10708,9450,0.7116,0.628,0.6672
+svm_biner,0.25,biner,0,Good/Moderate (AQI<=100),10923,12105,0.6739,0.7469,0.7085
+svm_biner,0.25,biner,1,Tidak sehat (AQI>100),10708,9526,0.7097,0.6314,0.6683
+svm_ovr,1.0,4kelas,0,Good,652,0,0.0,0.0,0.0
+svm_ovr,1.0,4kelas,1,Moderate,10271,15127,0.5894,0.8681,0.7021
+svm_ovr,1.0,4kelas,2,Unhealthy_Sensitive,5226,0,0.0,0.0,0.0
+svm_ovr,1.0,4kelas,3,Unhealthy+,5482,6504,0.5035,0.5974,0.5465
+svm_ovr,1.0,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,15127,0.6303,0.8729,0.7321
+svm_ovr,1.0,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,6504,0.7866,0.4778,0.5945
+svm_ovr_bobot,1.0,4kelas,0,Good,652,8152,0.0577,0.7209,0.1068
+svm_ovr_bobot,1.0,4kelas,1,Moderate,10271,1465,0.6608,0.0942,0.165
+svm_ovr_bobot,1.0,4kelas,2,Unhealthy_Sensitive,5226,1042,0.2131,0.0425,0.0708
+svm_ovr_bobot,1.0,4kelas,3,Unhealthy+,5482,10972,0.4011,0.8028,0.5349
+svm_ovr_bobot,1.0,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,9617,0.7108,0.6258,0.6656
+svm_ovr_bobot,1.0,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,12014,0.6598,0.7403,0.6977
+svm_ovr_bobot,0.25,4kelas,0,Good,652,8215,0.0578,0.7285,0.1071
+svm_ovr_bobot,0.25,4kelas,1,Moderate,10271,1138,0.6028,0.0668,0.1203
+svm_ovr_bobot,0.25,4kelas,2,Unhealthy_Sensitive,5226,1026,0.2251,0.0442,0.0739
+svm_ovr_bobot,0.25,4kelas,3,Unhealthy+,5482,11252,0.3941,0.8088,0.5299
+svm_ovr_bobot,0.25,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,9353,0.7052,0.6039,0.6506
+svm_ovr_bobot,0.25,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,12278,0.6476,0.7425,0.6918
+svm_ovr,0.25,4kelas,0,Good,652,0,0.0,0.0,0.0
+svm_ovr,0.25,4kelas,1,Moderate,10271,15053,0.5896,0.8642,0.701
+svm_ovr,0.25,4kelas,2,Unhealthy_Sensitive,5226,0,0.0,0.0,0.0
+svm_ovr,0.25,4kelas,3,Unhealthy+,5482,6578,0.4994,0.5992,0.5448
+svm_ovr,0.25,biner_dari_4kelas,0,Good/Moderate (AQI<=100),10923,15053,0.6308,0.8693,0.7311
+svm_ovr,0.25,biner_dari_4kelas,1,Tidak sehat (AQI>100),10708,6578,0.7829,0.4809,0.5959
