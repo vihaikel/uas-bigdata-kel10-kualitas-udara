@@ -1,0 +1,39 @@
+Terhubung ke MongoDB: mongodb://localhost:27017 | database: kualitas_udara | koleksi: prediksi
+
+=== OPERASI SIMPAN (insert_many) ===
+Dokumen tersimpan: 43262
+
+=== OPERASI BACA ===
+Jumlah dokumen: 43262
+
+-- find_one(): contoh satu dokumen hasil prediksi
+{
+  "id_pengukuran": "20250101000100",
+  "timestamp": "2025-01-01 00:01:00",
+  "label_asli": "Unhealthy",
+  "kategori_prediksi": "Unhealthy",
+  "benar": true,
+  "model": "Linear SVC (OneVsRest)",
+  "sumber": "Spark MLlib"
+}
+
+-- find(): 5 prediksi SALAH pertama (benar = false)
+{"id_pengukuran": "20250101030100", "timestamp": "2025-01-01 03:01:00", "label_asli": "Unhealthy_Sensitive", "kategori_prediksi": "Moderate", "benar": false, "model": "Random Forest", "sumber": "Spark MLlib"}
+{"id_pengukuran": "20250101030100", "timestamp": "2025-01-01 03:01:00", "label_asli": "Unhealthy_Sensitive", "kategori_prediksi": "Unhealthy", "benar": false, "model": "Linear SVC (OneVsRest)", "sumber": "Spark MLlib"}
+{"id_pengukuran": "20250101031600", "timestamp": "2025-01-01 03:16:00", "label_asli": "Unhealthy_Sensitive", "kategori_prediksi": "Moderate", "benar": false, "model": "Random Forest", "sumber": "Spark MLlib"}
+{"id_pengukuran": "20250101031600", "timestamp": "2025-01-01 03:16:00", "label_asli": "Unhealthy_Sensitive", "kategori_prediksi": "Unhealthy", "benar": false, "model": "Linear SVC (OneVsRest)", "sumber": "Spark MLlib"}
+{"id_pengukuran": "20250101033100", "timestamp": "2025-01-01 03:31:00", "label_asli": "Unhealthy_Sensitive", "kategori_prediksi": "Unhealthy", "benar": false, "model": "Linear SVC (OneVsRest)", "sumber": "Spark MLlib"}
+
+-- aggregate(): akurasi per model (dihitung dari data di MongoDB)
+{"jumlah": 21631, "benar": 12192, "model": "Linear SVC (OneVsRest)", "akurasi": 0.5636}
+{"jumlah": 21631, "benar": 12808, "model": "Random Forest", "akurasi": 0.5921}
+
+-- aggregate(): sebaran kategori prediksi per model
+Linear SVC (OneVsRest)       Moderate               15126
+Linear SVC (OneVsRest)       Unhealthy              6505
+Random Forest                Good                   10
+Random Forest                Moderate               12648
+Random Forest                Unhealthy              7190
+Random Forest                Unhealthy_Sensitive    1783
+
+Bukti tersimpan di reports\mongodb_bukti.txt

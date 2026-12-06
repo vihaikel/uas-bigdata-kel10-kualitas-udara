@@ -1,0 +1,21 @@
+id_pengukuran,timestamp,label_asli,kategori_prediksi,benar,model,sumber
+20250101000100,2025-01-01 00:01:00,Unhealthy,Unhealthy,True,Linear SVC (OneVsRest),Spark MLlib
+20250101001600,2025-01-01 00:16:00,Unhealthy,Unhealthy,True,Linear SVC (OneVsRest),Spark MLlib
+20250101003100,2025-01-01 00:31:00,Unhealthy,Unhealthy,True,Linear SVC (OneVsRest),Spark MLlib
+20250101004600,2025-01-01 00:46:00,Unhealthy,Unhealthy,True,Linear SVC (OneVsRest),Spark MLlib
+20250101010100,2025-01-01 01:01:00,Unhealthy,Unhealthy,True,Linear SVC (OneVsRest),Spark MLlib
+20250101011600,2025-01-01 01:16:00,Unhealthy,Unhealthy,True,Linear SVC (OneVsRest),Spark MLlib
+20250101013100,2025-01-01 01:31:00,Unhealthy,Unhealthy,True,Linear SVC (OneVsRest),Spark MLlib
+20250101014600,2025-01-01 01:46:00,Unhealthy,Unhealthy,True,Linear SVC (OneVsRest),Spark MLlib
+20250101020100,2025-01-01 02:01:00,Unhealthy,Unhealthy,True,Linear SVC (OneVsRest),Spark MLlib
+20250101021600,2025-01-01 02:16:00,Unhealthy,Unhealthy,True,Linear SVC (OneVsRest),Spark MLlib
+20250101000100,2025-01-01 00:01:00,Unhealthy,Unhealthy,True,Random Forest,Spark MLlib
+20250101001600,2025-01-01 00:16:00,Unhealthy,Unhealthy,True,Random Forest,Spark MLlib
+20250101003100,2025-01-01 00:31:00,Unhealthy,Unhealthy,True,Random Forest,Spark MLlib
+20250101004600,2025-01-01 00:46:00,Unhealthy,Unhealthy,True,Random Forest,Spark MLlib
+20250101010100,2025-01-01 01:01:00,Unhealthy,Unhealthy,True,Random Forest,Spark MLlib
+20250101011600,2025-01-01 01:16:00,Unhealthy,Unhealthy,True,Random Forest,Spark MLlib
+20250101013100,2025-01-01 01:31:00,Unhealthy,Unhealthy,True,Random Forest,Spark MLlib
+20250101014600,2025-01-01 01:46:00,Unhealthy,Unhealthy,True,Random Forest,Spark MLlib
+20250101020100,2025-01-01 02:01:00,Unhealthy,Unhealthy,True,Random Forest,Spark MLlib
+20250101021600,2025-01-01 02:16:00,Unhealthy,Unhealthy,True,Random Forest,Spark MLlib

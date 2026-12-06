@@ -1,7 +1,10 @@
-sensor_1,sensor_2,korelasi_pearson
-pm25,co2,0.4809
-pm25,temp_c,-0.2652
-pm25,humidity,0.2404
-co2,temp_c,-0.4242
-co2,humidity,0.4622
-temp_c,humidity,-0.8731
+sensor_1,sensor_2,korelasi_pearson,korelasi_spearman_label,peran
+co2,aqi_us,0.4682,0.4822,fitur
+temp_c,aqi_us,-0.2861,-0.2411,fitur
+humidity,aqi_us,0.253,0.1926,fitur
+jam_sin,aqi_us,0.3034,0.2767,fitur
+jam_cos,aqi_us,0.221,0.2209,fitur
+bulan_sin,aqi_us,-0.0216,-0.0114,fitur
+bulan_cos,aqi_us,-0.1076,-0.1067,fitur
+hari_minggu,aqi_us,0.0332,0.0285,fitur
+pm25,aqi_us,0.9631,0.9254,referensi (bukan fitur)
