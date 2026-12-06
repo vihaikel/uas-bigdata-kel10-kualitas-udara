@@ -45,6 +45,8 @@ MAX_ITER = 100
 REG_GRID = [0.001, 0.01, 0.1, 1.0]
 KELAS4 = [0, 1, 2, 3]
 NAMA_KELAS = {0: "Good", 1: "Moderate", 2: "Unhealthy_Sensitive", 3: "Unhealthy+"}
+# Kelas SVM biner BUKAN Good/Moderate: 0 = Good+Moderate (AQI <= 100), 1 = tidak sehat (AQI > 100)
+NAMA_BINER = {0: "Good/Moderate (AQI<=100)", 1: "Tidak sehat (AQI>100)"}
 
 spark = (SparkSession.builder.appName("svm_ovr")
          .config("spark.sql.session.timeZone", "Asia/Jakarta")
@@ -132,16 +134,17 @@ def tulis_csv(path, baris, kolom):
 baris_tuning, baris_waktu, baris_recall = [], [], []
 
 
-def catat_recall(nama, split, kelas, m):
+def catat_recall(nama, split, kelas, m, nama_kelas):
     for c in kelas:
         d = m["per_kelas"][c]
         baris_recall.append(dict(model=nama, fraksi=args.fraksi, data=split, kelas=c,
-                                 nama_kelas=NAMA_KELAS.get(c, str(c)), n=d["n"],
+                                 nama_kelas=nama_kelas.get(c, str(c)), n=d["n"],
                                  recall=round(d["recall"], 4), precision=round(d["precision"], 4),
                                  f1=round(d["f1"], 4)))
 
 
-def jalankan(nama, builder, label_col, kelas, pakai_bobot=False, kolom_pred_label="label_4kelas"):
+def jalankan(nama, builder, label_col, kelas, pakai_bobot=False, kolom_pred_label="label_4kelas",
+             nama_kelas=NAMA_KELAS):
     print(f"\n===== {nama} =====")
     lt = tambah_bobot(latih_tuning) if pakai_bobot else latih_tuning
 
@@ -160,7 +163,7 @@ def jalankan(nama, builder, label_col, kelas, pakai_bobot=False, kolom_pred_labe
             terbaik = (met["macro_f1"], reg, met)
     _, reg_terbaik, met_val = terbaik
     print(f"  -> regParam terbaik: {reg_terbaik} (macroF1_val={terbaik[0]:.4f})")
-    catat_recall(nama, "validasi_2024", kelas, met_val)   # model hasil tuning (latih 2022-2023)
+    catat_recall(nama, "validasi_2024", kelas, met_val, nama_kelas)   # model hasil tuning (latih 2022-2023)
 
     # ---------------- 2. FINAL (latih 2022-2024 -> prediksi 2025)
     lf = tambah_bobot(latih_final) if pakai_bobot else latih_final
@@ -180,12 +183,12 @@ def jalankan(nama, builder, label_col, kelas, pakai_bobot=False, kolom_pred_labe
 
     # recall per kelas pada uji 2025: hanya untuk pelaporan, TIDAK dipakai memilih parameter
     met_uji = hitung_metrik(pred.withColumn(label_col, F.col(kolom_pred_label).cast("double")), label_col, kelas)
-    catat_recall(nama, "uji_2025", kelas, met_uji)
+    catat_recall(nama, "uji_2025", kelas, met_uji, nama_kelas)
     print(f"  latih {waktu_latih:.1f}s | prediksi {waktu_pred:.1f}s | {n_pred} baris uji")
     print(f"  uji 2025: macroF1={met_uji['macro_f1']:.4f}  acc={met_uji['akurasi']:.4f}")
     for c in kelas:
         d = met_uji["per_kelas"][c]
-        print(f"    kelas {c} {NAMA_KELAS.get(c, ''):<20} n={d['n']:<6} recall={d['recall']:.4f} "
+        print(f"    kelas {c} {nama_kelas.get(c, ''):<26} n={d['n']:<6} recall={d['recall']:.4f} "
               f"precision={d['precision']:.4f} f1={d['f1']:.4f}")
     dist = {int(r["prediction"]): r["count"] for r in pred.groupBy("prediction").count().collect()}
     print("  sebaran PREDIKSI per kelas:", dict(sorted(dist.items())))
@@ -203,7 +206,8 @@ for pakai_bobot in varian:
              label_col="label_4kelas", kelas=KELAS4, pakai_bobot=pakai_bobot)
 
 if not args.tanpa_biner:
-    jalankan("svm_biner", buat_biner, label_col="label_biner", kelas=[0, 1], kolom_pred_label="label_biner")
+    jalankan("svm_biner", buat_biner, label_col="label_biner", kelas=[0, 1], kolom_pred_label="label_biner",
+             nama_kelas=NAMA_BINER)
 
 # ------------------------------------------------------------------ LAPORAN
 tulis_csv(os.path.join(args.report_dir, "hasil_tuning_svm.csv"), baris_tuning,
