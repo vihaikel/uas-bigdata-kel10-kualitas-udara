@@ -161,3 +161,4 @@ volumes:
   resourcemanager-data:
   nodemanager1-data:
   nodemanager2-data:
+  mongodb-data:
