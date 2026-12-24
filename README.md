@@ -34,9 +34,9 @@ Label biner tambahan (`label_biner`): 0 = Good/Moderate, 1 = tidak sehat (AQI > 
 | Frekuensi | sekitar 15 menit |
 | Ukuran | sekitar 106 ribu baris (angka pastinya ada di `reports/laporan_pembersihan.md`) |
 | Atribut | `aqi_us`, `aqi_cn`, `pm25`, `pm10`, `pm1`, `co2`, `temp_c`, `temp_f`, `humidity` |
-| Sumber / URL | **TODO: isi nama penyedia dan URL dataset** |
-| Lisensi | **TODO: isi lisensi atau ketentuan penggunaan** |
-| Cara pengumpulan | **TODO: isi (mis. diunduh dari Kaggle / diperoleh dari ... )** |
+| Sumber / URL | **https://data.mendeley.com/datasets/v9ykfbnvwk** |
+| Lisensi | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). |
+| Cara pengumpulan | **Diperoleh dari pengukuran menggunakan perangkat AirVisual Pro** |
 
 Keterbatasan data: terdapat celah waktu (mis. Maret–Mei 2023 tidak ada data, 2023 hanya mencakup sekitar 178 hari, dan 2025 berhenti pada September). Rincian per tahun ada di `reports/analisis_ringkasan_tahun.csv` dan `reports/grafik_ringkasan_tahun.png`.
 
@@ -243,15 +243,15 @@ Hasil lengkap dihasilkan otomatis dan tidak ditulis ulang di sini agar selalu se
 
 | Nama | NIM | Kontribusi |
 |---|---|---|
-| **Mohamad Hafiz Sabar** | **24051204071** | **TODO** |
-| **Yoan Fandi Effendi** | **24051204072** | **TODO** |
-| **Renjiro Albajili Mahdika** | **24051204077** | **TODO** |
-| **Fawwaz Baghiz** | **24051204094** | **TODO** |
-| **Muhammad Fahreza Yudistra** | **240512040103** | **TODO** |
+| **Mohamad Hafiz Sabar** | **24051204071** | **Membangun Model Pembanding dan Melakukan Evaluasi Seluruh Model.** |
+| **Yoan Fandi Effendi** | **24051204072** | **Mencari dan Mengelola Data, Pengunggahan Data ke HDFS, dan Dokumentasi Data.** |
+| **Renjiro Albajili Mahdika** | **24051204077** | **Pemodelan dengan Spark MLlib, Tuning Parameter, dan Penanganan Ketimpangan Kelas.** |
+| **Fawwaz Baghiz** | **24051204094** | **Preprocessing dan Data Cleaning dengan Apache Spark (ETL).** |
+| **Muhammad Fahreza Yudistra** | **240512040103** | **Analisis dan Rekayasa Fitur, Visualisasi, Scalling, dan Train-Test Split Data** |
 
 ## 11. Referensi
 
 - Dokumentasi Apache Hadoop: <https://hadoop.apache.org/docs/stable/>
 - Dokumentasi Apache Spark dan MLlib: <https://spark.apache.org/docs/3.5.6/>
 - U.S. EPA, *Technical Assistance Document for the Reporting of Daily Air Quality (AQI)*.
-- Dataset: **TODO: sumber dataset**
+- Dataset: **https://data.mendeley.com/datasets/v9ykfbnvwk**
